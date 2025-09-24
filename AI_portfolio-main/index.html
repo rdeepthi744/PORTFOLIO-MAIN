@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deepthi.R - Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loader Section -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <div class="loader-spinner"></div>
+        <p>Loading Portfolio...</p>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>Deepthi.R</h2>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="#skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Deepthi</span>
+          </h1>
+          <div class="hero-subtitle">
+            <span class="typing-text" id="typing-text"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-description">
+            My name is Deepthi I am a full stack developer
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-primary glass-effect" id="resume-btn">
+              <i class="fas fa-download"></i>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-envelope"></i>
+              Get In Touch
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="macbook-container">
+            <div class="macbook-screen">
+              <div class="code-editor glass-effect">
+                <div class="editor-header">
+                  <div class="editor-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                  </div>
+                  <div class="editor-title">portfolio.js</div>
+                </div>
+                <div class="editor-content">
+                  <div class="line-numbers" id="line-numbers">
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                  </div>
+                  <div class="code-content">
+                    <pre id="code-typing"></pre>
+                    <span class="code-cursor">|</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="macbook-base"></div>
+            <div class="macbook-notch"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <a href="#projects" class="scroll-down">
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">Here are some of my recent works</p>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1: AI Portfolio -->
+          <div class="project-card glass-effect">
+            <div class="project-image">
+              <i class="fas fa-globe project-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">AI Portfolio</h3>
+              <p class="project-description">
+                This is a portfolio which is used to describe my achievements
+                and showcase my skills as a developer.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">React</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Movie Application -->
+          <div class="project-card glass-effect">
+            <div class="project-image">
+              <i class="fas fa-film project-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Movie Application</h3>
+              <p class="project-description">
+                Developed a dynamic Movie Explorer web application using React,
+                featuring search and filter functionalities with interactive UI
+                components for enhanced user experience.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">React JS</span>
+                <span class="tech-tag">Javascript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Lung X-ray Disease Detection -->
+          <div class="project-card glass-effect">
+            <div class="project-image">
+              <i class="fas fa-lungs project-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Lung X-ray Disease Detection</h3>
+              <p class="project-description">
+                Developed an AI-powered medical diagnostic system using Python
+                and deep learning to detect lung diseases from X-ray images,
+                achieving high accuracy in pneumonia and COVID-19 detection.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow</span>
+                <span class="tech-tag">Keras</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Pandas</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Payroll Management System -->
+          <div class="project-card glass-effect">
+            <div class="project-image">
+              <i class="fas fa-money-check-alt project-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Payroll Management System</h3>
+              <p class="project-description">
+                Built a comprehensive payroll management system using SQL for
+                efficient employee data management, salary calculations, and
+                automated report generation with advanced database operations.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Database Design</span>
+                <span class="tech-tag">Stored Procedures</span>
+                <span class="tech-tag">Triggers</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Food Application -->
+          <div class="project-card glass-effect">
+            <div class="project-image">
+              <i class="fas fa-utensils project-icon"></i>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Food Application</h3>
+              <p class="project-description">
+                A food application allows users to browse menus, place orders,
+                and choose delivery or pickup options easily.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Hibernate</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Technologies</h2>
+          <p class="section-subtitle">Technologies I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="category-title">Backend Technologies</h3>
+            <div class="skills-list">
+              <div class="skill-item glass-effect">
+                <i class="fab fa-java skill-icon"></i>
+                <span class="skill-name">Java</span>
+              </div>
+              <div class="skill-item glass-effect">
+                <i class="fas fa-database skill-icon"></i>
+                <span class="skill-name">JDBC</span>
+              </div>
+              <div class="skill-item glass-effect">
+                <i class="fas fa-database skill-icon"></i>
+                <span class="skill-name">MySQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Frontend Technologies</h3>
+            <div class="skills-list">
+              <div class="skill-item glass-effect">
+                <i class="fab fa-html5 skill-icon"></i>
+                <span class="skill-name">HTML</span>
+              </div>
+              <div class="skill-item glass-effect">
+                <i class="fab fa-css3-alt skill-icon"></i>
+                <span class="skill-name">CSS</span>
+              </div>
+              <div class="skill-item glass-effect">
+                <i class="fab fa-js-square skill-icon"></i>
+                <span class="skill-name">JavaScript</span>
+              </div>
+              <div class="skill-item glass-effect">
+                <i class="fab fa-js-square skill-icon"></i>
+                <span class="skill-name">React</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Let's connect and work together</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item glass-effect">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Email</h3>
+                <p>rdeepthi744@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item glass-effect">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Phone</h3>
+                <p>8867146289</p>
+              </div>
+            </div>
+            <div class="contact-item glass-effect">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Location</h3>
+                <p>Available for Remote Work</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form class="form glass-effect">
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-input"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-input"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-input"
+                  placeholder="Subject"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  class="form-input"
+                  rows="5"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary glass-effect">
+                <i class="fas fa-paper-plane"></i>
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link glass-effect">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="#" class="social-link glass-effect">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" class="social-link glass-effect">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="social-link glass-effect">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2025 Deepthi All rights reserved.</p>
+          <p>Full Stack Developer</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="constants.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
